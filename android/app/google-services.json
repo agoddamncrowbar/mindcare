@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "500275058162",
+    "project_id": "mindcare-9963b",
+    "storage_bucket": "mindcare-9963b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:500275058162:android:2376a9732ab7480c49076b",
+        "android_client_info": {
+          "package_name": "com.example.mindcare"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBqK24MGL9_NATyp7WdbyDcRu_TfBlpnCs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
